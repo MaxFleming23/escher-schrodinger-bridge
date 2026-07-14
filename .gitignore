@@ -1,0 +1,5 @@
+output/frames/
+output/*.mkv
+.ipynb_checkpoints/
+__pycache__/
+data/bird-fish.jpg
