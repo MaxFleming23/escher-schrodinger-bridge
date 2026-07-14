@@ -1,8 +1,7 @@
 # Schrödinger Bridge Morphing — Escher *Sky and Water* Demo
 
 Morph one image into another with **entropy-regularized optimal transport**
-(the *Schrödinger bridge*), solved by convolutional Sinkhorn — every iteration
-is just two Gaussian blurs, so no dense cost matrix is ever built.
+(the *Schrödinger bridge*), solved by convolutional Sinkhorn.
 
 ![preview](output/preview.gif)
 
